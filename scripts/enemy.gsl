@@ -1,0 +1,7 @@
+game {
+    enemy {
+        health = 30
+        speed = 2
+        count = 3
+    }
+}

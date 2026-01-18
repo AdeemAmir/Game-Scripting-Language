@@ -1,0 +1,6 @@
+game {
+    player {
+        health = 120
+        speed = 5
+    }
+}

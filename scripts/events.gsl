@@ -1,0 +1,15 @@
+game {
+    event on_hit {
+        damage = 10
+    }
+
+    event on_shoot {
+        enabled = true
+        regen = 0   
+    }
+
+    event on_heal {
+        enabled = true
+        amount = 5
+    }
+}

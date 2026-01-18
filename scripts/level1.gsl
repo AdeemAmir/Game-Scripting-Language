@@ -1,0 +1,8 @@
+game {
+    level {
+        id = 1
+        enemy_count = 3
+        enemy_speed = 2
+        player_health = 120
+    }
+}
